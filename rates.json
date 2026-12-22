@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-22 10:04:31",
+  "update_time": "2026-12-22 11:04:14",
   "rates": [
     {
       "bank": "臺灣銀行",
@@ -37,16 +37,16 @@
     {
       "bank": "兆豐銀行",
       "USD": {
-        "cash_buy": 32.69,
-        "cash_sell": 33.36,
-        "spot_buy": 33.03,
-        "spot_sell": 33.13
+        "cash_buy": 32.7,
+        "cash_sell": 33.37,
+        "spot_buy": 33.04,
+        "spot_sell": 33.14
       },
       "EUR": {
-        "cash_buy": 34.56,
-        "cash_sell": 35.9,
-        "spot_buy": 35.18,
-        "spot_sell": 35.58
+        "cash_buy": 34.55,
+        "cash_sell": 35.89,
+        "spot_buy": 35.17,
+        "spot_sell": 35.57
       },
       "CNY": {
         "cash_buy": 4.834,
@@ -70,34 +70,34 @@
     {
       "bank": "第一銀行",
       "USD": {
-        "cash_buy": 32.831,
-        "cash_sell": 33.346,
-        "spot_buy": 33.039,
-        "spot_sell": 33.139
+        "cash_buy": 32.839,
+        "cash_sell": 33.354,
+        "spot_buy": 33.047,
+        "spot_sell": 33.147
       },
       "EUR": {
-        "cash_buy": 34.861,
-        "cash_sell": 35.867,
-        "spot_buy": 35.164,
-        "spot_sell": 35.564
+        "cash_buy": 34.866,
+        "cash_sell": 35.872,
+        "spot_buy": 35.169,
+        "spot_sell": 35.569
       },
       "CNY": {
-        "cash_buy": 4.832,
-        "cash_sell": 4.985,
-        "spot_buy": 4.905,
-        "spot_sell": 4.955
+        "cash_buy": 4.833,
+        "cash_sell": 4.986,
+        "spot_buy": 4.906,
+        "spot_sell": 4.956
       },
       "JPY": {
-        "cash_buy": 0.2008,
-        "cash_sell": 0.2082,
-        "spot_buy": 0.2025,
-        "spot_sell": 0.2065
+        "cash_buy": 0.2009,
+        "cash_sell": 0.2083,
+        "spot_buy": 0.2026,
+        "spot_sell": 0.2066
       },
       "AUD": {
-        "cash_buy": 21.141,
-        "cash_sell": 21.771,
-        "spot_buy": 21.356,
-        "spot_sell": 21.556
+        "cash_buy": 21.152,
+        "cash_sell": 21.782,
+        "spot_buy": 21.367,
+        "spot_sell": 21.567
       }
     },
     {
@@ -136,22 +136,22 @@
     {
       "bank": "玉山銀行",
       "USD": {
-        "cash_buy": 32.79,
-        "cash_sell": 33.34,
-        "spot_buy": 33.04,
-        "spot_sell": 33.14
+        "cash_buy": 32.8,
+        "cash_sell": 33.35,
+        "spot_buy": 33.05,
+        "spot_sell": 33.15
       },
       "EUR": {
-        "cash_buy": 34.88,
-        "cash_sell": 35.88,
-        "spot_buy": 35.18,
-        "spot_sell": 35.58
+        "cash_buy": 34.89,
+        "cash_sell": 35.89,
+        "spot_buy": 35.19,
+        "spot_sell": 35.59
       },
       "CNY": {
-        "cash_buy": 4.86,
-        "cash_sell": 5.02,
-        "spot_buy": 4.906,
-        "spot_sell": 4.956
+        "cash_buy": 4.862,
+        "cash_sell": 5.022,
+        "spot_buy": 4.908,
+        "spot_sell": 4.958
       },
       "JPY": {
         "cash_buy": 0.2017,
@@ -202,22 +202,22 @@
     {
       "bank": "台新銀行",
       "USD": {
-        "cash_buy": 32.841,
-        "cash_sell": 33.318,
-        "spot_buy": 33.043,
-        "spot_sell": 33.143
+        "cash_buy": 32.849,
+        "cash_sell": 33.326,
+        "spot_buy": 33.051,
+        "spot_sell": 33.151
       },
       "EUR": {
-        "cash_buy": 34.865,
-        "cash_sell": 35.881,
-        "spot_buy": 35.198,
-        "spot_sell": 35.548
+        "cash_buy": 34.864,
+        "cash_sell": 35.88,
+        "spot_buy": 35.197,
+        "spot_sell": 35.547
       },
       "CNY": {
-        "cash_buy": 4.8378,
-        "cash_sell": 4.9678,
-        "spot_buy": 4.9068,
-        "spot_sell": 4.9528
+        "cash_buy": 4.839,
+        "cash_sell": 4.969,
+        "spot_buy": 4.908,
+        "spot_sell": 4.954
       },
       "JPY": {
         "cash_buy": 0.2006,
@@ -226,19 +226,19 @@
         "spot_sell": 0.2061
       },
       "AUD": {
-        "cash_buy": 21.066,
-        "cash_sell": 21.85,
-        "spot_buy": 21.348,
-        "spot_sell": 21.568
+        "cash_buy": 21.074,
+        "cash_sell": 21.858,
+        "spot_buy": 21.356,
+        "spot_sell": 21.576
       }
     },
     {
       "bank": "合作金庫",
       "USD": {
-        "cash_buy": 32.721,
-        "cash_sell": 33.359,
-        "spot_buy": 33.036,
-        "spot_sell": 33.136
+        "cash_buy": 32.728,
+        "cash_sell": 33.366,
+        "spot_buy": 33.043,
+        "spot_sell": 33.143
       },
       "EUR": {
         "cash_buy": 34.62,
@@ -247,10 +247,10 @@
         "spot_sell": 35.55
       },
       "CNY": {
-        "cash_buy": 4.8,
-        "cash_sell": 4.993,
-        "spot_buy": 4.903,
-        "spot_sell": 4.953
+        "cash_buy": 4.801,
+        "cash_sell": 4.994,
+        "spot_buy": 4.904,
+        "spot_sell": 4.954
       },
       "JPY": {
         "cash_buy": 0.1957,
